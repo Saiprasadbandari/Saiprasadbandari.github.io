@@ -26,7 +26,7 @@ function runBootSequence(onDone){
     '> LOADING IDENTITY MATRIX: SAI_PRASAD_BANDARI',
     '> MOUNTING SKILL MODULES [PYTHON, SQL, PYTORCH]',
     '> SYNCING EXPERIENCE LOG (2020 - 2026)',
-    '> COMPILING PROJECT ARCHIVE [4 ENTRIES]',
+    '> COMPILING PROJECT ARCHIVE [7 ENTRIES]',
     '> ESTABLISHING SECURE CHANNEL...',
     '> RENDER PIPELINE READY',
     '> ACCESS GRANTED'
@@ -231,8 +231,8 @@ function initTypedText(){
   if (!el) return;
   const phrases = [
     'AI / ML ENGINEER',
-    'DATA SCIENTIST',
-    'RAG · LLM AGENTS · MLOPS',
+    'RAG · RECSYS · MLOPS',
+    'LLM AGENTS · RAG',
     'MSc AI SYSTEMS — EPITA, PARIS',
     'AVAILABLE FROM JAN 2027'
   ];
